@@ -10,8 +10,7 @@ This Eledger UI project is used with two different projects(repositories):
 
 All these 3 projects are combined to make a single application E-ledger. So, Eledger UI is an part of these repositories.
 
-The main use of this project is to provide a User Interface to the user, So that they can use the application very easily.
-
+The main use of this project is to provide a User Interface to the user, So that they can use the application very easily. All the APIs created before are used in this Angular project.
 ## Technologies Used
 * **Angular 9:** [Angular 9](https://angular.io/guide/architecture) is the latest version of Angular — a framework for building web and mobile client-side apps with JavaScript or more precisely a super-language of JavaScript called TypeScript built by Microsoft.
 * **HTML 5:** [Hypertext Markup Language](https://www.w3schools.com/html/) is the standard markup language for documents designed to be displayed in a web browser. It can be assisted by technologies such as Cascading Style Sheets and scripting languages such as JavaScript.
