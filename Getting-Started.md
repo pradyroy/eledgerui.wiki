@@ -1,11 +1,11 @@
 # Prerequisites
 
 You are going to need :
-* Knowledge of Java
-* [Building SpringBoot Maven Project ](https://www.javatpoint.com/spring-maven-project)
-* SQL commands
-* [SpringToolSuite](https://spring.io/tools) (Eclipse based IDE used to develop spring applications)
-* MariaDB for Database (We have used the [docker image of MariaDB](https://hub.docker.com/_/mariadb/) for this project.)
+* Knowledge of [Angular 9](https://angular.io/guide/architecture)
+* [Hypertext Markup Language](https://www.w3schools.com/html/) (HTML)
+* [Cascading Style Sheets](https://www.w3schools.com/css/) (CSS)
+* [Visual Studio Code](https://code.visualstudio.com/) (source-code editor made by Microsoft for building applications)
+* [Node.js](https://nodejs.org/en/), install and setup Node.js in your system.
 
 
 # Clone the project
@@ -14,32 +14,26 @@ To use this project, simply clone the project to your local directory. To clone 
 
 1. **Git** on your Command Line Interface or Terminal and clone this repository using the command -
 
-    `git clone https://github.com/royforge/eledgerapi.git`
+    `git clone https://github.com/royforge/eledgerui.git`
 
-2. From Github.com, Clone or Download the project from GitHub. This is the [Project link](https://github.com/arpitgoyal43/EledgerUser/).
+2. From Github.com, Clone or Download the project from GitHub. This is the [Project link](https://github.com/royforge/eledgerui).
 
 # Installing Required Softwares
-
-* Spring Tool Suite is an IDE to develop Spring applications. It is an Eclipse-based development environment. It provides a ready-to-use environment to implement, run, deploy, and debug the application. It validates our application and provides quick fixes for the applications. Download it from here [Spring Tool Suite](http://www.sts-tool.eu/downloads/sts-tool)
-
-* Postman is a collaboration platform for API development. Postman's features simplify each step of building an API and streamline collaboration so you can create better APIs—faster. This is an optional tool. Download it from here [Postman](https://www.postman.com/downloads/)
-
-* Java 13 is used. The Java JDK 13 is a development environment for building applications, and components using the Java programming language.Download [Java 13](https://www.oracle.com/java/technologies/javase-jdk13-downloads.html) from here
-
+* Setup [Node.js Environment variable](https://www.tutorialspoint.com/nodejs/nodejs_environment_setup.htm) in the system. This is the first step to start your application.
+* Install the [Visual Studio Code](https://code.visualstudio.com/) into your system. Visual Studio Code is a lightweight but powerful source code editor which runs on your desktop and is available for Windows, macOS and Linux. It comes with built-in support for JavaScript, TypeScript and Node.js and has a rich ecosystem of extensions for other languages (such as C++, C#, Java, Python, PHP, Go) and runtimes (such as .NET and Unity).
+* Here you go, your tools setup is ready now.
 
 # Run the project
+* Open Visual Studio Code on you system and import the project by clicking on top left corner on `File` and then click on `Open Folder...` after that select the cloned project from GitHub i.e., `eledgerui`.
 
-* Open the Spring Tool Suite IDE. Now right click on the `EledgerUser` project then click on `Run as` and then again click on `Spring Boot App`. Now your spring boot application will start on port 8081.
+    ![Import image](https://github.com/royforge/eledgerui/blob/replace-lists-from-UI/wiki-images/Screenshot%20(174).png)
+* Now You have complete code in VScode editor and you are ready to start you Eledger UI application.
+* To start the Eledger UI Application type the following command in Terminal. This command will redirect you to the default login page of the application. This command may takes time, So Keep patience.
 
-     `URL: http://localhost:8081`
+    `> ng serve -o`
 
-     This the base url for all APIs.
+    ![Terminal image](https://github.com/royforge/eledgerui/blob/replace-lists-from-UI/wiki-images/Capture.PNG)
 
-     ![user management image](https://github.com/arpitgoyal43/EledgerUser/blob/mail-signup/wiki-images/usermanagement.PNG)
-* This Project also contain Swagger UI. Swagger UI allows anyone — be it your development team or your end consumers — to visualize and interact with the API’s resources without having any of the implementation logic in place. It’s automatically generated from your OpenAPI (formerly known as Swagger) Specification, with the visual documentation making it easy for back end implementation and client side consumption.
+So, Now your application is start on **Port: 4200** and you can access you application on:
 
-     `Swagger UI URL: http://localhost:8081/swagger-ui.html#/`
-      
-     ![Swagger UI image](https://github.com/arpitgoyal43/EledgerUser/blob/mail-signup/wiki-images/swagger%20user%20management.PNG)
-
-   Now you are ready to use the user management APIs. You can also see all the APIs in detail in [Restful APIs](https://github.com/arpitgoyal43/EledgerUser/wiki) section.
+`URL: http://localhost:4200/login`
